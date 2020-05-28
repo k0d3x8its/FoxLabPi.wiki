@@ -52,11 +52,37 @@ Below you will type the code that is indented on each step
 ### Mount USB Storage
 - <u>**Step 7**</u>: Create a directory for the USB storage. Replace foxlab with desired name
   - `sudo mkdir /media/foxlab`
+<br>
 
-- <u>**Step 8**</u>:
-- <u>**Step 9**</u>:
+- <u>**Step 8**</u>: Change the owner of the directory you just created in step 7
+  - `sudo chown pi /media/foxlab`
+<br>
+
+- <u>**Step 9**</u>: Show all devices and look for the USB storage 
+  - `sudo fdisk -l`
+<br>
 - <u>**Step 10**</u>:
 - <u>**Step 11**</u>:
+- <u>**Step 12**</u>:
+- <u>**Step 13**</u>:
+- <u>**Step 14**</u>:
+- <u>**Step 15**</u>:
+- <u>**Step 16**</u>:
+- <u>**Step 17**</u>:
+- <u>**Step 18**</u>:
+- <u>**Step 19**</u>:
+- <u>**Step 20**</u>:
+- <u>**Step 21**</u>:
+- <u>**Step 22**</u>:
+- <u>**Step 23**</u>:
+- <u>**Step 24**</u>:
+- <u>**Step 25**</u>:
+- <u>**Step 26**</u>:
+- <u>**Step 27**</u>:
+- <u>**Step 28**</u>:
+- <u>**Step 29**</u>:
+- <u>**Step 30**</u>:
+- <u>**Step 31**</u>:
 <br>
 
 ---
