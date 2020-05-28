@@ -12,7 +12,7 @@ Below is how to manually install GitLab CE to a Raspberry Pi 4 with 4GB of memor
 - SD Card 16GB or larger
 - Raspbian OS Lite
 - USB Storage *(preferably USB 3.0)*
-- Internet Access (*for updating system before install* )
+- Internet Access *(for updating system before install)*
 - Text editor such as Nano, Vi, Vim, etc.
 <br>
 
@@ -31,7 +31,7 @@ Below you will type the code that is indented on each step
 <br>
 
 ### Change Password
-- <u>**Step 3**</u>: Display the current password
+- <u>**Step 3**</u>: Change the current password
   - `passwd`
 <br>
 <br>
@@ -63,7 +63,7 @@ Below you will type the code that is indented on each step
 
 - <u>**Step 9**</u>: This command will show all devices connected to the Pi. Find the USB storage and remember which partition it is
   - `sudo fdisk -l`
-    - *(Optional)* - Make sure that **ONLY** the USB storage is connected to the Pi. If so the USB storage will always be */dev/sda1*. Going forward we will be referring to the USB storage as */dev/sda1*.
+    - *(Optional)* - Make sure that **ONLY** the USB storage is connected to the Pi. If so then the USB storage will always be */dev/sda1*. Going forward we will be referring to the USB storage as */dev/sda1*.
 <br>
 
 - <u>**Step 10**</u>: Format the USB storage to ext4
@@ -85,16 +85,19 @@ Below you will type the code that is indented on each step
 - <u>**Step 14**</u>: Insert the UUID you copied into the text below and copy the entire text and paste into the document you opened in the previous step
   - `UUID=a322538a-2390-4d4f-b13a-7f057b4f2117  /media/foxlab  ext4  defaults  0  0`
 <br>
+  - <u>**Step 15**</u>: now save the file by pressing [CTRL+x] to exit the program then press the 'Y' key to save the modification followed by pressing [ENTER] to write the changes to the file
 <br>
 
 ### Increase Swapsize
-- <u>**Step 15**</u>: Show RAM and swapsize
+- <u>**Step 16**</u>: Show RAM and swapsize
   - `free --mega | awk '{print (NR==1?"Type":""), $1, $2, $3, (NR==1?"":$4)}' | column -t`
 <br>
 
-- <u>**Step 16**</u>:
-- <u>**Step 17**</u>:
-- <u>**Step 18**</u>:
+- <u>**Step 17**</u>: Edit the swapfile document
+  - `sudo nano /etc/dphys-swapfile`
+<br>
+
+- <u>**Step 18**</u>: once the file is open in nano scroll down till you see `#CONF_SWAPSIZE=2048` and remove the # symbol
 - <u>**Step 19**</u>:
 - <u>**Step 20**</u>:
 - <u>**Step 21**</u>:
@@ -108,6 +111,7 @@ Below you will type the code that is indented on each step
 - <u>**Step 29**</u>:
 - <u>**Step 30**</u>:
 - <u>**Step 31**</u>:
+- <u>**Step 32**</u>:
 <br>
 
 ---
