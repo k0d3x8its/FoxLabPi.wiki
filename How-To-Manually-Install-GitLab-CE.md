@@ -2,7 +2,7 @@
 Below is how to manually install GitLab CE to a Raspberry Pi 4 with 4GB of memory. The Instructions are provided by [MikrocontrollerProjekte](https://github.com/MikrocontollerProjekte/) where the automated installer is provided by [k0d3x8its](https://github.com/k0d3x8its/FoxLabPi/). MikrocontrollerProjekte has created a video for you to follow when manually installing GitLab CE on the Pi - find it below. Both the installer and the manual instructions will install and configure GitLab CE on your Pi.
 <br>
 <br>
-## Sections
+## Content
 - [Requirements](https://github.com/k0d3x8its/FoxLabPi/wiki/How-To-Manually-Install-GitLab-CE#requirements)
 - [Text Instructions](https://github.com/k0d3x8its/FoxLabPi/wiki/How-To-Manually-Install-GitLab-CE#text-instructions)
 - [Video Instructions](https://github.com/k0d3x8its/FoxLabPi/wiki/How-To-Manually-Install-GitLab-CE#video-instructions)
@@ -28,10 +28,12 @@ Below you will type the code that is indented on each step
 - <u>**Step 2**</u>: Upgrade all installed packages to their latest versions
   - `sudo apt upgrade`
 <br>
+<br>
 
 ### Change Password
 - <u>**Step 3**</u>: Display the current password
   - `passwd`
+<br>
 <br>
 
 ### Change Hostname
@@ -46,7 +48,8 @@ Below you will type the code that is indented on each step
 ### Enable SSH
 - <u>**Step 6**</u>: Enable SSH
   - You can type the command `raspi-config` and enable SSH by going to *Interface Options > SSH > Enable*
-    - (*Optional* ) - Before inserting the SD card into the Raspberry Pi, but after flashing Raspbian, you can go to the Boot drive and add a file named *ssh*. make sure to type it exactly as it is here
+    - *(Optional)* - Before inserting the SD card into the Raspberry Pi, but after flashing Raspbian, you can go to the Boot drive and add a file named *ssh*. make sure to type it exactly as it is here
+<br>
 <br>
 
 ### Mount USB Storage
@@ -58,15 +61,37 @@ Below you will type the code that is indented on each step
   - `sudo chown pi /media/foxlab`
 <br>
 
-- <u>**Step 9**</u>: Show all devices and look for the USB storage 
+- <u>**Step 9**</u>: This command will show all devices connected to the Pi. Find the USB storage and remember which partition it is
   - `sudo fdisk -l`
+    - *(Optional)* - Make sure that **ONLY** the USB storage is connected to the Pi. If so the USB storage will always be */dev/sda1*. Going forward we will be referring to the USB storage as */dev/sda1*.
 <br>
-- <u>**Step 10**</u>:
-- <u>**Step 11**</u>:
-- <u>**Step 12**</u>:
-- <u>**Step 13**</u>:
-- <u>**Step 14**</u>:
-- <u>**Step 15**</u>:
+
+- <u>**Step 10**</u>: Format the USB storage to ext4
+  - `sudo mkfs.ext4 /dev/sda1`
+<br>
+
+- <u>**Step 11**</u>: Mount the USB storage to the directory created in step 7
+  - `sudo mount /dev/sda1 /media/foxlab`
+<br>
+
+- <u>**Step 12**</u>: Copy the USB storage UUID (Universally Unique Identifier) and save it to your clipboard or a document. It will be used in the next step
+  - `blkid /dev/sda1`
+<br>
+
+- <u>**Step 13**</u>: Edit the fstab document
+  - `sudo nano /etc/fstab
+<br>
+
+- <u>**Step 14**</u>: Insert the UUID you copied into the text below and copy the entire text and paste into the document you opened in the previous step
+  - `UUID=a322538a-2390-4d4f-b13a-7f057b4f2117  /media/foxlab  ext4  defaults  0  0`
+<br>
+<br>
+
+### Increase Swapsize
+- <u>**Step 15**</u>: Show RAM and swapsize
+  - `free --mega | awk '{print (NR==1?"Type":""), $1, $2, $3, (NR==1?"":$4)}' | column -t`
+<br>
+
 - <u>**Step 16**</u>:
 - <u>**Step 17**</u>:
 - <u>**Step 18**</u>:
