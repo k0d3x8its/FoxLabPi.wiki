@@ -83,7 +83,7 @@ Below you will type the code that is indented on each step
   - `sudo nano /etc/fstab`
 <br>
 
-- <u>**Step 14**</u>: Insert the UUID you copied into the text below and copy the entire text and paste into the document you opened in the previous step
+- <u>**Step 14**</u>: Insert the UUID you copied earlier into the text below and copy the entire text and paste into the document you opened in the previous step
   - `UUID=a322538a-2390-4d4f-b13a-7f057b4f2117  /media/foxlab  ext4  defaults  0  0`
 <br>
 
