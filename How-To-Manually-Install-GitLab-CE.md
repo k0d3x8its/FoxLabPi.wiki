@@ -121,9 +121,15 @@ Below you will type the code that is indented on each step
   - `sudo nano /etc/gitlab/gitlab.rb`
 <br>
 
-- <u>**Step 23**</u>:
-- <u>**Step 24**</u>:
-- <u>**Step 25**</u>:
+  - <u>**Step 22a**</u>: once the file is open in nano scroll down till you see `external_url` and insert your IP as it is typed below (with http:// before the IP
+    - `http://19.168.78.35`
+<br>
+
+  - <u>**Step 22b**</u>: scroll down to line 750 and replace it with the text below
+    - `unicorn['worker_processes'] = 2`
+<br>
+
+- <u>**Step 22c**</u>: 
 - <u>**Step 26**</u>:
 - <u>**Step 27**</u>:
 - <u>**Step 28**</u>:
