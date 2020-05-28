@@ -121,22 +121,43 @@ Below you will type the code that is indented on each step
   - `sudo nano /etc/gitlab/gitlab.rb`
 <br>
 
-  - <u>**Step 22a**</u>: once the file is open in nano scroll down till you see `external_url` and insert your IP as it is typed below (with http:// before the IP
+  - <u>**Step 22a**</u>: Once the file is open in nano scroll down till you see `external_url` and insert your IP as it is typed below (with http:// before the IP
     - `http://19.168.78.35`
 <br>
 
-  - <u>**Step 22b**</u>: scroll down to line 750 and replace it with the text below
+- <u>**Step 22b**</u>: Scroll down to line 440 and replace the existing path with the directory path that you created in step 7. Make sure to add `git-data` to the end of the path
+  - `/media/foxlab/git-data`
+<br>
+
+  - <u>**Step 22c**</u>: Scroll down to line 750 and replace it with the text below
     - `unicorn['worker_processes'] = 2`
 <br>
 
-- <u>**Step 22c**</u>: 
-- <u>**Step 26**</u>:
-- <u>**Step 27**</u>:
-- <u>**Step 28**</u>:
-- <u>**Step 29**</u>:
-- <u>**Step 30**</u>:
-- <u>**Step 31**</u>:
-- <u>**Step 32**</u>:
+- <u>**Step 22d**</u>: Scroll down to line 814 and change the sidekiq concurrency to 9
+  - `sidekiq['concurrency'] = 9`
+<br>
+
+- <u>**Step 26**</u>: Once all the above is conducted properly, then you can reconfigure GitLab
+  - `sudo gitlab-ctl reconfigure`
+<br>
+
+- <u>**Step 27**</u>: Visit the IP address with http:// in front of it and, then you should be prompted to type in a new password. This will be the password for the admin account
+  - `http://192.168.178.35`
+<br>
+<br>
+
+### Check GitLab is Running After Reboot
+- <u>**Step 28**</u>: Check the GitLab status and see if everything is running as it should
+  - `sudo gitlab-ctl status`
+<br>
+
+- <u>**Step 29**</u>: Stop all GitLab processes
+  - `sudo gitlab-ctl stop`
+<br>
+
+- <u>**Step 30**</u>: Then reboot
+  - `reboot`
+<br>
 <br>
 
 ---
