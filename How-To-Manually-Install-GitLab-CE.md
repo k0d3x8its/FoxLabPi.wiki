@@ -98,8 +98,12 @@ Below you will type the code that is indented on each step
   - `sudo nano /etc/dphys-swapfile`
 <br>
 
-- <u>**Step 18**</u>: once the file is open in nano scroll down till you see `#CONF_SWAPSIZE=2048` and remove the # symbol
-- <u>**Step 19**</u>:
+- <u>**Step 18**</u>: once the file is open in nano scroll down till you see `#CONF_SWAPSIZE=2048` and remove the `#` symbol
+<br>
+
+- <u>**Step 19**</u>: Check RAM and swapsize. It should now display 2048
+  - `free --mega | awk '{print (NR==1?"Type":""), $1, $2, $3, (NR==1?"":$4)}' | column -t`
+<br>
 - <u>**Step 20**</u>:
 - <u>**Step 21**</u>:
 - <u>**Step 22**</u>:
