@@ -88,6 +88,7 @@ Below you will type the code that is indented on each step
 
 - <u>**Step 15**</u>: Now press [CTRL+x] to exit the program then press the 'Y' key to save the modification followed by pressing [ENTER] to write the changes to the file
 <br>
+<br>
 
 ### Increase Swapsize
 - <u>**Step 16**</u>: Show RAM and swapsize
@@ -104,9 +105,21 @@ Below you will type the code that is indented on each step
 - <u>**Step 19**</u>: Check RAM and swapsize. It should now display 2048
   - `free --mega | awk '{print (NR==1?"Type":""), $1, $2, $3, (NR==1?"":$4)}' | column -t`
 <br>
-- <u>**Step 20**</u>:
-- <u>**Step 21**</u>:
-- <u>**Step 22**</u>:
+<br>
+
+### Install Gitlab
+- <u>**Step 20**</u>: Download GitLab CE 12.6.2
+  - `curl -Lo gitlab-ce_12.6.2-ce.0_armhf.deb https://packages.gitlab.com/gitlab/raspberry-pi2/packages/raspbian/stretch/gitlab-ce_12.6.2-ce.0_armhf.deb/download.deb`
+<br>
+
+- <u>**Step 21**</u>: Install GitLab CE 12.6.2
+  - `sudo dpkg -i gitlab-ce_12.6.2-ce.0_armhf.deb`
+<br>
+
+- <u>**Step 22**</u>: Edit the GitLab configuration file
+  - `sudo nano /etc/gitlab/gitlab.rb`
+<br>
+
 - <u>**Step 23**</u>:
 - <u>**Step 24**</u>:
 - <u>**Step 25**</u>:
