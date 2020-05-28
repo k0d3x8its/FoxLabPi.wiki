@@ -80,7 +80,7 @@ Below you will type the code that is indented on each step
 <br>
 
 - <u>**Step 13**</u>: Edit the fstab document
-  - `sudo nano /etc/fstab
+  - `sudo nano /etc/fstab`
 <br>
 
 - <u>**Step 14**</u>: Insert the UUID you copied into the text below and copy the entire text and paste into the document you opened in the previous step
