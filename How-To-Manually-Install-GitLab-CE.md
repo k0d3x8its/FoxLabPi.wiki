@@ -10,8 +10,8 @@ Below is how to manually install GitLab CE to a Raspberry Pi 4 with 4GB of memor
   - [Change Hostname](https://github.com/k0d3x8its/FoxLabPi/wiki/How-To-Manually-Install-GitLab-CE#change-hostname)
   - [Enable SSH]()
   - [Mount USB Storage]()
-  - []()
-  - []()
+  - [Increase Swapsize]()
+  - [Install GitLab]()
   - []()
 - [Video Instructions](https://github.com/k0d3x8its/FoxLabPi/wiki/How-To-Manually-Install-GitLab-CE#video-instructions)
 ---
