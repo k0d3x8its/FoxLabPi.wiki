@@ -13,7 +13,7 @@ Below is how to manually install GitLab CE to a Raspberry Pi 4 with 4GB of memor
 - SD Card 16GB or larger
 - Raspbian OS Lite
 - USB Storage *(preferably USB 3.0)*
-- Internet Access *(for updating system before install)*
+- Internet Access *(for updating system before install and downloading GitLab)*
 - Text editor such as Nano, Vi, Vim, etc.
 <br>
 
