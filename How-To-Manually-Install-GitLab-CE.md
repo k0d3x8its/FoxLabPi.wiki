@@ -8,11 +8,11 @@ Below is how to manually install GitLab CE to a Raspberry Pi 4 with 4GB of memor
   - [Update System](https://github.com/k0d3x8its/FoxLabPi/wiki/How-To-Manually-Install-GitLab-CE#update-system)
   - [Change Password](https://github.com/k0d3x8its/FoxLabPi/wiki/How-To-Manually-Install-GitLab-CE#change-password)
   - [Change Hostname](https://github.com/k0d3x8its/FoxLabPi/wiki/How-To-Manually-Install-GitLab-CE#change-hostname)
-  - [Enable SSH]()
-  - [Mount USB Storage]()
-  - [Increase Swapsize]()
-  - [Install GitLab]()
-  - [Check GitLab Is Running After Reboot]()
+  - [Enable SSH](https://github.com/k0d3x8its/FoxLabPi/wiki/How-To-Manually-Install-GitLab-CE#enable-ssh)
+  - [Mount USB Storage](https://github.com/k0d3x8its/FoxLabPi/wiki/How-To-Manually-Install-GitLab-CE#mount-usb-storage)
+  - [Increase Swapsize](https://github.com/k0d3x8its/FoxLabPi/wiki/How-To-Manually-Install-GitLab-CE#increase-swapsize)
+  - [Install GitLab](https://github.com/k0d3x8its/FoxLabPi/wiki/How-To-Manually-Install-GitLab-CE#install-gitlab)
+  - [Check GitLab Is Running After Reboot](https://github.com/k0d3x8its/FoxLabPi/wiki/How-To-Manually-Install-GitLab-CE#check-gitlab-is-running-after-reboot)
 - [Video Instructions](https://github.com/k0d3x8its/FoxLabPi/wiki/How-To-Manually-Install-GitLab-CE#video-instructions)
 ---
 ## Requirements
