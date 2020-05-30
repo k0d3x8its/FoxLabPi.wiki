@@ -1,5 +1,5 @@
 # Installation of GitLab CE on a Raspberry Pi 4 (4GB)
-Below is how to manually install GitLab CE to a Raspberry Pi 4 with 4GB of memory. The Instructions are provided by [MikrocontrollerProjekte](https://github.com/MikrocontollerProjekte/) where the automated installer is provided by [k0d3x8its](https://github.com/k0d3x8its/FoxLabPi/). MikrocontrollerProjekte has created a video for you to follow when manually installing GitLab CE on the Pi - find it below. Both the installer and the manual instructions will install and configure GitLab CE on your Pi.
+Below is how to manually install GitLab CE to a Raspberry Pi 4 with 4GB of memory. The Instructions are provided by [MikrocontrollerProjekte](https://github.com/MikrocontollerProjekte/) with smalls changes I made and, the automated installer is provided by [k0d3x8its](https://github.com/k0d3x8its/FoxLabPi/). MikrocontrollerProjekte has created a video for you to follow when manually installing GitLab CE on the Pi - find it below. Both the installer and the manual instructions will install and configure GitLab CE on your Pi.
 <br>
 <br>
 ## Content
@@ -94,7 +94,7 @@ Below you will type the code that is indented on each step
   - `UUID=a322538a-2390-4d4f-b13a-7f057b4f2117  /media/foxlab  ext4  defaults  0  0`
 <br>
 
-- <u>**Step 15**</u>: Now press [CTRL+x] to exit the program then press the 'Y' key to save the modification followed by pressing [ENTER] to write the changes to the file
+- <u>**Step 15**</u>: Now press [CTRL+X] to exit the program then press the 'Y' key to save the modification followed by pressing [ENTER] to write the changes to the file
 <br>
 <br>
 
