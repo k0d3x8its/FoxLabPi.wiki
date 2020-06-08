@@ -128,7 +128,7 @@ Below you will type the code that is indented on each step
   - `sudo nano /etc/gitlab/gitlab.rb`
 <br>
 
-  - <u>**Step 22a**</u>: Once the file is open in nano scroll down till you see `external_url` and insert your IP as it is typed below (with http:// before the IP
+  - <u>**Step 22a**</u>: Once the file is open in nano scroll down till you see `external_url` and insert your IP as it is typed below (with http:// before the IP)
     - `http://19.168.78.35`
 <br>
 
